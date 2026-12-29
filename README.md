@@ -1,2 +1,3 @@
-# isolated-superspeed-usb-dock
-隔离型超高速 USB 扩展坞 · AI Agent 赛道 · #嘉立创EDA AI生态热身赛
+# 许愿式综合硬件开发
+
+AI Agent 赛道 · #嘉立创EDA AI生态热身赛
